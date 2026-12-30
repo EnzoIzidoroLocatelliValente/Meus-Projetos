@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Natalino</title>
+</head>
+<body style="text-align: center; background-color: bisque;">
+    <h1>Login papai noel</h1>
+
+<div class="login-container">
+    <label for="nome">Usuário</label>
+    <input type="text"id="nome"placeholder="Digite seu usuário">
+
+    <label for="senha">Senha</label>
+    <input type="password" id="senha" placeholder="Digite sua senha">
+
+    <button onclick="logar()">Entrar</button>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+<style>
+.login-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 350px;
+    padding: 25px;
+    background: #f88b8b;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    font-family: Arial, sans-serif;
+    margin: auto;
+
+}
+
+.login-container label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+}
+
+.login-container input {
+    padding: 13px 15px;
+    border: 1px solid #059300;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+    background: #6cff9d;
+}
+
+.login-container input:focus {
+    border-color: #6366f1;
+    background: #ff3939;
+    box-shadow: 0 0 0 3px rgba(99,102,241,0.15);
+}
+
+.login-container input::placeholder {
+    color: #aaa;
+}
+</style>
+
+    <script src="script.js"></script>
+</body>
+</html>
